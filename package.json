@@ -1,0 +1,62 @@
+{
+  "name": "changelog-invaders",
+  "version": "1.0.0",
+  "description": "Turn your changelog into a game - A retro Space Invaders-style arcade game React component",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "lint": "eslint src --ext ts,tsx",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "peerDependencies": {
+    "react": ">=17.0.0",
+    "react-dom": ">=17.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "@vitejs/plugin-react": "^4.2.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "typescript": "^5.3.0",
+    "vite": "^5.0.0",
+    "vite-plugin-dts": "^3.7.0"
+  },
+  "keywords": [
+    "changelog",
+    "game",
+    "space-invaders",
+    "arcade",
+    "react",
+    "react-component",
+    "gamification",
+    "retro",
+    "pixel-art",
+    "chiptune"
+  ],
+  "author": "Kamil Banc <mail@kbanc.com> (https://github.com/kbanc85)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kbanc85/changelog-invaders"
+  },
+  "homepage": "https://github.com/kbanc85/changelog-invaders#readme",
+  "bugs": {
+    "url": "https://github.com/kbanc85/changelog-invaders/issues"
+  }
+}

@@ -24,6 +24,10 @@ Drop this React component into your app and watch your changelog transform into 
 
 *Blast through bugs, collect power-ups, fly through version stargates!*
 
+### 🕹️ [Play the Live Demo →](https://rightclickprompt.com/changelog)
+
+Try it right now on the Right Click Prompt changelog page — no install needed!
+
 ---
 
 ## 🚀 Add to Your Project in 3 Steps

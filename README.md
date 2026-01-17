@@ -18,6 +18,45 @@ Drop this React component into your app and watch your changelog transform into 
 
 ---
 
+## 🎬 See It In Action
+
+![Changelog Invaders Demo](assets/demo.gif)
+
+*Blast through bugs, collect power-ups, fly through version stargates!*
+
+---
+
+## 🚀 Add to Your Project in 3 Steps
+
+### Step 1: Install the package
+
+```bash
+npm install changelog-invaders
+```
+
+### Step 2: Create a changelog page (or add to existing one)
+
+Create a new file like `app/changelog/page.tsx` (Next.js) or `src/pages/Changelog.tsx` (Vite/CRA):
+
+```tsx
+import { ChangelogInvaders } from 'changelog-invaders'
+
+export default function ChangelogPage() {
+  return (
+    <ChangelogInvaders
+      gameTitle="MY APP ODYSSEY"
+      versions={["v1.0.0", "v1.1.0", "v2.0.0"]}
+    />
+  )
+}
+```
+
+### Step 3: There is no step 3. You're done! 🎉
+
+Visit your changelog page and start playing. High scores save automatically.
+
+---
+
 ### Why Add This to Your Changelog?
 
 - 🎮 **Users will actually visit your changelog** — Nobody reads changelogs. Everyone plays games.
